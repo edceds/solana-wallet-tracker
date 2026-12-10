@@ -1,0 +1,10 @@
+{
+  "name": "solana-wallet-tracker",
+  "version": "1.0.0",
+  "description": "Track any Solana wallet live: every buy and sell on pump.fun, PumpSwap, LaunchLab, Raydium, Jupiter. One file, no dependencies.",
+  "type": "module",
+  "bin": { "solana-wallet-tracker": "track.mjs" },
+  "engines": { "node": ">=22" },
+  "keywords": ["solana", "wallet-tracker", "pumpfun", "pump.fun", "memecoin", "copy-trading", "telegram-bot"],
+  "license": "MIT"
+}
