@@ -1,5 +1,7 @@
 # Solana wallet tracker
 
+[![Kabal bots, every round](https://91-90-81-119.sslip.io/api/bots/badge.svg)](https://kabal.markets/bots?from=gh)
+
 Prints every buy and sell a Solana wallet makes, live: pump.fun, PumpSwap, LaunchLab (bonk.fun), Raydium, Jupiter,
 Orca, Meteora. One file, no dependencies, no API key.
 
